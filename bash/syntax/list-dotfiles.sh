@@ -1,0 +1,5 @@
+#!/bin/bash
+for file in ./dotfiles/.[!.]*; do
+    [[ -f "$file" ]] || continue
+    echo "$file"
+done
