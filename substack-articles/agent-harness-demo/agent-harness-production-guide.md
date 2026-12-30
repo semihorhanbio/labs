@@ -6,6 +6,8 @@ Then it needs to use a tool. Then it needs to remember a user, stop before sendi
 
 This walkthrough uses nine small Python examples to build that picture: from a basic chatbot to evaluations. The snippets are intentionally compact. They show the shape of each component; production systems need additional engineering around reliability, access control, observability, and deployment.
 
+You can find the full code implementation for this article in the [agent-harness-demo repository](https://github.com/semihorhanbio/labs/tree/main/substack-articles/agent-harness-demo).
+
 ## 1. Start with a model interface
 
 A chatbot can begin with a list of messages and one model call per turn:
