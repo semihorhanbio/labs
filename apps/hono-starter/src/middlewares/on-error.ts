@@ -10,7 +10,7 @@ const onError: ErrorHandler = (err, c) => {
   const statusCode = currentStatus !== OK
     ? (currentStatus as ContentfulStatusCode)
     : INTERNAL_SERVER_ERROR;
-  // eslint-disable-next-line node/prefer-global/process
+
   const env = c.env?.NODE_ENV || process.env?.NODE_ENV;
   return c.json(
     {
