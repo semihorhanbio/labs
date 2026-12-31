@@ -6,6 +6,7 @@
     "lint:fix": "eslint --fix"
   },
   "dependencies": {
+    "@hono/zod-openapi": "^1.8.0",
     "hono": "^5.0.0"
   },
   "devDependencies": {
