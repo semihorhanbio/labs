@@ -1,7 +1,6 @@
 import { boolean, pgTable, serial, text, timestamp } from "drizzle-orm/pg-core";
-import { toZodV4SchemaTyped } from "@/lib/zod-utils";
 import { createInsertSchema, createSelectSchema } from "drizzle-zod";
-import { z } from "@hono/zod-openapi";
+import { toZodV4SchemaTyped } from "@/lib/zod-utils";
 
 export const tasks = pgTable("tasks", {
   id: serial().primaryKey(),
